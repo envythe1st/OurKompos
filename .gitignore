@@ -1,0 +1,21 @@
+# Backend / Maven
+target/
+!.mvn/wrapper/maven-wrapper.jar
+
+# Environment & Logs
+.env
+*.log
+
+# IDE
+.idea/
+*.iml
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Flutter (persiapan untuk folder frontend)
+frontend/.dart_tool/
+frontend/.packages
+frontend/build/
